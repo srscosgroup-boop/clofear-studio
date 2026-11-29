@@ -2883,7 +2883,7 @@ __webpack_require__.$Refresh$.runtime = __webpack_require__(/*! ./node_modules/r
 const SITE_URL = "https://strategic-creative-2.emergent.host";
 const WHATSAPP_NUMBER = "918401741372";
 const WHATSAPP_DISPLAY = "+91 84017 41372";
-const EMAIL = "hello@clofear.com";
+const EMAIL = "clofear@gmail.com";
 const OG_IMAGE = `${SITE_URL}/assets/og-cover.jpg`;
 const waLink = message => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 
@@ -7979,7 +7979,7 @@ function StartProject() {
                   "x-component": "p",
                   "x-id": "StartProject_142_20",
                   "x-dynamic": "false",
-                  children: "We've received your enquiry and will reply within one working day. If it's urgent, write to us directly at hello@clofear.com."
+                  children: "We've received your enquiry and will reply within one working day. If it's urgent, write to us directly at clofear@gmail.com."
                 }, void 0, false, {
                   fileName: _jsxFileName,
                   lineNumber: 142,
