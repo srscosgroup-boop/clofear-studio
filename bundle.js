@@ -6916,30 +6916,102 @@ var _jsxFileName = "/app/frontend/src/pages/Services.jsx";
 
 
 
+
 const CATEGORIES = [{
   n: "01",
   title: "BRAND",
-  explanation: "Strategy and identity that make businesses memorable. We define what you stand for, then build the identity to carry it.",
-  included: ["Brand Strategy", "Brand Identity", "Brand Guidelines", "Positioning", "Messaging"],
-  deliverables: ["Brand strategy document", "Identity system + logo suite", "Brand guidelines", "Messaging framework"]
+  explanation: "Strategic brand identities built to make businesses recognisable, consistent and memorable. We define your positioning and translate it into a distinctive visual identity.",
+  included: [
+    "Brand Strategy",
+    "Brand Identity",
+    "Logo Design",
+    "Brand Guidelines",
+    "Positioning & Messaging"
+  ],
+  deliverables: [
+    "Brand strategy document",
+    "Logo suite and visual identity",
+    "Brand guidelines",
+    "Typography and colour system",
+    "Brand messaging framework"
+  ]
 }, {
   n: "02",
   title: "CREATIVE",
-  explanation: "Visual systems that make businesses impossible to ignore. Campaigns, content and design built from the brand outward.",
-  included: ["Graphic Design", "Campaign Design", "Social Media Creative", "Content Creation", "Advertising Creative"],
-  deliverables: ["Campaign key visuals", "Social media template system", "Content direction + production", "Advertising creative sets"]
+  explanation: "Creative design that gives your brand a distinctive visual voice. From everyday marketing materials to campaigns, we create content that communicates clearly and stands out.",
+  included: [
+    "Graphic Design",
+    "Social Media Creatives",
+    "Campaign Design",
+    "Advertising Creatives",
+    "Print & Digital Design"
+  ],
+  deliverables: [
+    "Campaign key visuals",
+    "Social media post and story designs",
+    "Marketing and advertising creatives",
+    "Print-ready design files",
+    "Creative direction"
+  ]
 }, {
   n: "03",
-  title: "DIGITAL",
-  explanation: "Digital experiences designed to turn attention into action. Websites that look like the brand and work like a sales tool.",
-  included: ["Website Design", "Website Development", "Landing Pages", "Digital Experiences"],
-  deliverables: ["Sitemap + UX structure", "UI design system", "Developed, launched website", "Conversion-focused landing pages"]
+  title: "SOCIAL MEDIA",
+  explanation: "Consistent social media management that keeps your brand active, organised and connected with its audience. We plan, publish and monitor your content.",
+  included: [
+    "Social Media Management",
+    "Content Calendar Planning",
+    "Post Scheduling & Publishing",
+    "Captions & Hashtags",
+    "Account Optimisation",
+    "Monthly Performance Reports",
+    "Basic Community Management"
+  ],
+  deliverables: [
+    "Monthly content calendar",
+    "Scheduled and published content",
+    "Captions and hashtag research",
+    "Profile optimisation",
+    "Monthly performance report"
+  ]
 }, {
   n: "04",
-  title: "GROWTH",
-  explanation: "Marketing systems that turn attention into customers. Strategy, campaigns and optimization measured against revenue.",
-  included: ["Marketing Strategy", "Digital Marketing", "Lead Generation", "Advertising Management", "Conversion Optimization"],
-  deliverables: ["Marketing strategy + plan", "Campaign setup + management", "Lead generation funnels", "Reporting + optimization cycles"]
+  title: "WEBSITE DEVELOPMENT",
+  explanation: "Professional websites built around your business goals. Choose flexible WordPress development or custom-coded solutions, with support from setup through launch.",
+  included: [
+    "WordPress Website Development",
+    "Custom Website Development",
+    "Business Websites",
+    "Landing Pages",
+    "Domain & Hosting Setup",
+    "SSL Configuration",
+    "Website Deployment"
+  ],
+  deliverables: [
+    "Website structure and page planning",
+    "Responsive website design",
+    "WordPress or custom development",
+    "Domain and hosting configuration",
+    "SSL setup and deployment",
+    "Website testing and launch"
+  ]
+}, {
+  n: "05",
+  title: "DIGITAL GROWTH",
+  explanation: "Digital marketing foundations that help businesses attract attention, generate enquiries and improve their online performance.",
+  included: [
+    "Digital Marketing Strategy",
+    "Lead Generation",
+    "Advertising Management",
+    "SEO Foundations",
+    "Conversion Optimisation"
+  ],
+  deliverables: [
+    "Digital marketing strategy",
+    "Campaign planning and setup",
+    "Lead generation recommendations",
+    "Basic SEO implementation",
+    "Performance tracking and reporting"
+  ]
 }];
 function Services() {
   return /*#__PURE__*/(0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_5__.jsxDEV)("div", {
