@@ -7476,7 +7476,7 @@ var _jsxFileName = "/app/frontend/src/pages/StartProject.jsx",
 
 
 
-const API = `${"https://strategic-creative-2.preview.emergentagent.com"}/api`;
+const API = "/api";
 const SERVICE_OPTIONS = ["Branding", "Creative", "Website", "Marketing", "Lead Generation", "Advertising", "Other"];
 const BUDGETS = ["Under AED 10,000", "AED 10,000 — 25,000", "AED 25,000 — 50,000", "AED 50,000+", "Not sure yet"];
 const INDUSTRIES = ["Real Estate", "Beauty + Wellness", "F&B", "Hospitality", "Retail", "Technology", "Other"];
@@ -7573,6 +7573,7 @@ function StartProject() {
         services
       });
       setStatus("sent");
+      if (typeof window !== "undefined" && typeof window.gtag === "function") { window.gtag("event", "generate_lead", { event_category: "engagement", event_label: "project_enquiry" }); }
     } catch {
       setStatus("error");
     }

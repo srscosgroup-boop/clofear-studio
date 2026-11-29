@@ -18,3 +18,7 @@ Upload the contents of this folder to a static host (Netlify supports `_redirect
 - `bundle.js` — recovered compiled React application
 - `assets/main.css` — original compiled stylesheet
 - `assets/` — recovered logos, portfolio images, and fonts
+
+
+## Enquiries, SEO and analytics
+See `SETUP-NEXT-STEPS.md` for Vercel environment variables, Resend domain verification, Google Analytics 4 setup, and Search Console steps. The enquiry endpoint is `api/enquiries.js`.
