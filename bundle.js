@@ -7220,7 +7220,7 @@ function Services() {
                 lineNumber: 91,
                 columnNumber: 19
               }, this), /*#__PURE__*/(0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_5__.jsxDEV)("div", {
-                className: "md:col-span-4",
+                className: "md:col-span-5 min-w-0",
                 "x-file-name": "Services",
                 "x-line-number": "94",
                 "x-column": "18",
@@ -7228,7 +7228,7 @@ function Services() {
                 "x-id": "Services_94_18",
                 "x-dynamic": "false",
                 children: [/*#__PURE__*/(0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_5__.jsxDEV)("h2", {
-                  className: "text-4xl font-medium tracking-tight font-expanded md:text-6xl",
+                  className: "text-4xl font-medium tracking-tight font-expanded md:text-4xl xl:text-5xl break-words",
                   "x-file-name": "Services",
                   "x-line-number": "95",
                   "x-column": "20",
@@ -7306,7 +7306,7 @@ function Services() {
                 lineNumber: 94,
                 columnNumber: 19
               }, this), /*#__PURE__*/(0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_5__.jsxDEV)("div", {
-                className: "md:col-span-4",
+                className: "md:col-span-3 min-w-0",
                 "x-file-name": "Services",
                 "x-line-number": "110",
                 "x-column": "18",
