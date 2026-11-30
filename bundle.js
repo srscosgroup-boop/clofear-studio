@@ -6398,27 +6398,55 @@ var _jsxFileName = "/app/frontend/src/pages/Plans.jsx";
 
 
 
+
 const PLANS = [{
   n: "01",
   name: "BRAND FOUNDATION",
-  for: "For businesses building or repositioning a brand.",
-  includes: ["Strategy", "Positioning", "Visual Identity", "Brand Guidelines"]
+  for: "For businesses building, launching or repositioning a brand.",
+  includes: [
+    "Brand Strategy & Positioning",
+    "Logo & Visual Identity",
+    "Typography & Colour System",
+    "Brand Guidelines",
+    "Brand Applications & Creative Assets"
+  ]
 }, {
   n: "02",
   name: "DIGITAL PRESENCE",
-  for: "For businesses that need a professional digital presence.",
-  includes: ["Website Strategy", "UX/UI", "Website Design", "Development", "Launch"]
+  for: "For businesses that need a professional website and a stronger online presence.",
+  includes: [
+    "Website Strategy & UX/UI",
+    "WordPress Website Development",
+    "Custom Website Development",
+    "Responsive Design",
+    "On-Page SEO Essentials",
+    "Domain, Hosting & Deployment Setup"
+  ]
 }, {
   n: "03",
-  name: "GROWTH SYSTEM",
-  for: "For businesses ready to generate consistent demand.",
-  includes: ["Marketing Strategy", "Content", "Advertising", "Lead Generation", "Optimization"]
+  name: "SOCIAL & DIGITAL GROWTH",
+  for: "For businesses looking to build an active digital presence and reach the right audience.",
+  includes: [
+    "Social Media Strategy",
+    "Content Planning & Calendars",
+    "Social Media Creative & Design",
+    "Social Account Management",
+    "Digital Marketing Campaigns",
+    "Campaign Reporting & Optimization"
+  ]
 }, {
   n: "04",
   name: "CUSTOM",
-  for: "For businesses requiring a tailored combination of services.",
-  includes: ["Scoped around your business", "Any combination of Brand, Creative, Digital and Growth"]
+  for: "For businesses that need a tailored combination of creative and digital services.",
+  includes: [
+    "Custom Project Strategy",
+    "Branding & Creative Services",
+    "Website Design & Development",
+    "Social Media & Digital Marketing",
+    "Deliverables Scoped Around Your Goals"
+  ]
 }];
+
 function Plans() {
   return /*#__PURE__*/(0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_5__.jsxDEV)("div", {
     className: "page-fade",
