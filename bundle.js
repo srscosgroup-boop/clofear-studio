@@ -5554,23 +5554,29 @@ var _jsxFileName = "/app/frontend/src/pages/Home.jsx";
 
 
 
+
 const SERVICES = [{
   n: "01",
   title: "BRAND",
-  line: "Strategy and identity that make businesses memorable."
+  line: "Build a distinctive brand through strategy, positioning and visual identity."
 }, {
   n: "02",
   title: "CREATIVE",
-  line: "Visual systems that make businesses impossible to ignore."
+  line: "Create impactful visuals, graphic design and creative assets that make your brand stand out."
 }, {
   n: "03",
-  title: "DIGITAL",
-  line: "Experiences designed to turn attention into action."
+  title: "SOCIAL MEDIA",
+  line: "Build an engaging social presence through content, creative design and account management."
 }, {
   n: "04",
-  title: "GROWTH",
-  line: "Marketing systems that turn attention into customers."
+  title: "WEBSITE DEVELOPMENT",
+  line: "Build responsive WordPress and custom websites designed around your business."
+}, {
+  n: "05",
+  title: "DIGITAL GROWTH",
+  line: "Connect strategy, digital marketing and campaign optimization to support business growth."
 }];
+
 const STEPS = [{
   n: "01",
   title: "IDEA",
